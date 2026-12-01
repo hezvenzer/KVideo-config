@@ -448,14 +448,6 @@
     "priority": 1
   },
   {
-    "id": "souav",
-    "name": "🔞souavZY",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "liangzi2",
     "name": "量子资源2",
     "baseUrl": "http://cj.lziapi.com/api.php/provide/vod",
@@ -732,14 +724,6 @@
     "name": "up优质资源站",
     "baseUrl": "https://api.yyzy-tv.vip/inc/apijson.php?ac=list",
     "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
-    "id": "souav",
-    "name": "🔞搜A-V资源站",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
-    "group": "premium",
     "enabled": true,
     "priority": 1
   },
@@ -1040,12 +1024,30 @@
     "priority": 10
   },
   {
+    "id": "souav",
+    "name": "🔞souavZY",
+    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 101,
+    "_comment": "超时/宕机"
+  },
+  {
+    "id": "souav",
+    "name": "🔞搜A-V资源站",
+    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 101,
+    "_comment": "超时/宕机"
+  },
+  {
     "id": "twzy",
     "name": "TW资源站",
     "baseUrl": "https://cj.10010888.xyz/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 118,
+    "priority": 119,
     "_comment": "超时/宕机"
   },
   {
