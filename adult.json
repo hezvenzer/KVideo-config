@@ -32,6 +32,14 @@
     "priority": 1
   },
   {
+    "id": "mangguo",
+    "name": "up芒果资源",
+    "baseUrl": "https://caiji.mgzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "dazhong",
     "name": "up大众资源",
     "baseUrl": "https://cdn.dzzyapi.com/api.php/provide/vod",
@@ -752,14 +760,6 @@
     "priority": 5
   },
   {
-    "id": "mangguo",
-    "name": "up芒果资源",
-    "baseUrl": "https://caiji.mgzyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "uku88",
     "name": "U酷资源88",
     "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
@@ -1029,7 +1029,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
@@ -1038,7 +1038,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
@@ -1047,7 +1047,7 @@
     "baseUrl": "https://cj.10010888.xyz/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 119,
+    "priority": 120,
     "_comment": "超时/宕机"
   },
   {
