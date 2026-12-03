@@ -39,6 +39,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_38cf5286",
+      "name": "up芒果资源",
+      "type": 1,
+      "api": "https://caiji.mgzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_b876b31c",
       "name": "up大众资源",
       "type": 1,
@@ -520,15 +529,6 @@
       "name": "鲸鱼资源",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_38cf5286",
-      "name": "up芒果资源",
-      "type": 1,
-      "api": "https://caiji.mgzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
