@@ -64,6 +64,14 @@
     "priority": 1
   },
   {
+    "id": "uku88",
+    "name": "U酷资源88",
+    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "subo",
     "name": "速博资源",
     "baseUrl": "https://subocaiji.com/api.php/provide/vod",
@@ -163,6 +171,14 @@
     "id": "subo1",
     "name": "🎬速播资源1",
     "baseUrl": "https://subocaiji.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "uku",
+    "name": "🎬U酷影视",
+    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 1
@@ -728,6 +744,14 @@
     "priority": 1
   },
   {
+    "id": "uku",
+    "name": "u酷资源站",
+    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "yzzy",
     "name": "up优质资源站",
     "baseUrl": "https://api.yyzy-tv.vip/inc/apijson.php?ac=list",
@@ -755,14 +779,6 @@
     "id": "jingyu",
     "name": "鲸鱼资源",
     "baseUrl": "https://jyzyapi.com/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "uku88",
-    "name": "U酷资源88",
-    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 5
@@ -803,14 +819,6 @@
     "id": "jinying1",
     "name": "🎬金鹰点播1",
     "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "uku",
-    "name": "🎬U酷影视",
-    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 5
@@ -920,6 +928,14 @@
     "priority": 5
   },
   {
+    "id": "jipin",
+    "name": "🔞新极品资源站",
+    "baseUrl": "https://jipinvip1.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "zuidazy2",
     "name": "最大资源站2",
     "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
@@ -984,14 +1000,6 @@
     "priority": 5
   },
   {
-    "id": "uku",
-    "name": "u酷资源站",
-    "baseUrl": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "pgxdy",
     "name": "🔞X色A-V资源站",
     "baseUrl": "https://www.pgxdy.com/api/json.php",
@@ -1016,20 +1024,12 @@
     "priority": 10
   },
   {
-    "id": "jipin",
-    "name": "🔞新极品资源站",
-    "baseUrl": "https://jipinvip1.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 10
-  },
-  {
     "id": "souav",
     "name": "🔞souavZY",
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 104,
+    "priority": 105,
     "_comment": "超时/宕机"
   },
   {
@@ -1038,7 +1038,7 @@
     "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 104,
+    "priority": 105,
     "_comment": "超时/宕机"
   },
   {
@@ -1047,7 +1047,7 @@
     "baseUrl": "https://cj.10010888.xyz/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 122,
+    "priority": 123,
     "_comment": "超时/宕机"
   },
   {
