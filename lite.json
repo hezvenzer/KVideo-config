@@ -16,6 +16,14 @@
     "priority": 1
   },
   {
+    "id": "taopian1",
+    "name": "淘片资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/taopian",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "xiguazyw",
     "name": "up西瓜资源",
     "baseUrl": "https://caiji.xgzyapi.com/api.php/provide/vod",
@@ -480,14 +488,6 @@
     "priority": 1
   },
   {
-    "id": "taopian1",
-    "name": "淘片资源1",
-    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/taopian",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "jingyu",
     "name": "鲸鱼资源",
     "baseUrl": "https://jyzyapi.com/provide/vod",
@@ -515,14 +515,6 @@
     "id": "modu",
     "name": "🎬魔都资源",
     "baseUrl": "https://www.mdzyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "zuida1",
-    "name": "🎬最大资源1",
-    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 5
@@ -595,14 +587,6 @@
     "id": "haohua2",
     "name": "豪华资源站2",
     "baseUrl": "https://haohuazy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "zuidazy2",
-    "name": "最大资源站2",
-    "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
     "group": "normal",
     "enabled": true,
     "priority": 5
