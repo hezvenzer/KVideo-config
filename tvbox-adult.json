@@ -21,6 +21,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_d2e8e883",
+      "name": "淘片资源1",
+      "type": 1,
+      "api": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/taopian",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_23388f32",
       "name": "up西瓜资源",
       "type": 1,
@@ -543,15 +552,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_d2e8e883",
-      "name": "淘片资源1",
-      "type": 1,
-      "api": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/taopian",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_0b70e6eb",
       "name": "鲸鱼资源",
       "type": 1,
@@ -583,15 +583,6 @@
       "name": "🎬魔都资源",
       "type": 1,
       "api": "https://www.mdzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_8468aa5e",
-      "name": "🎬最大资源1",
-      "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -673,15 +664,6 @@
       "name": "豪华资源站2",
       "type": 1,
       "api": "https://haohuazy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_f6caf772",
-      "name": "最大资源站2",
-      "type": 1,
-      "api": "http://zuidazy.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -984,19 +966,10 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_ccf2a73c",
-      "name": "[18+] 🔞玉兔资源",
+      "key": "cms_a_8452840d",
+      "name": "[18+] 🔞精品98资源",
       "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_5b4e8d96",
-      "name": "[18+] 🔞-老色逼-",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod",
+      "api": "https://jp98.vip/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1020,15 +993,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_76f59869",
-      "name": "[18+] 🔞玉兔2",
-      "type": 1,
-      "api": "https://yutuzy10.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_bd37b0e6",
       "name": "[18+] 🔞新极品资源站",
       "type": 1,
@@ -1047,37 +1011,10 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_7de11eca",
-      "name": "[18+] 🔞玉兔资源站",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_b0144a61",
-      "name": "[18+] 🔞老色X资源站",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_6168b734",
       "name": "[18+] 🔞X色仓库资源3",
       "type": 1,
       "api": "https://hsckzy888.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_8452840d",
-      "name": "[18+] 🔞精品98资源",
-      "type": 1,
-      "api": "https://jp98.vip/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
