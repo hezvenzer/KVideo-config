@@ -597,6 +597,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_8468aa5e",
+      "name": "🎬最大资源1",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_35175d3e",
       "name": "🎬金鹰点播1",
       "type": 1,
@@ -673,6 +682,15 @@
       "name": "豪华资源站2",
       "type": 1,
       "api": "https://haohuazy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_f6caf772",
+      "name": "最大资源站2",
+      "type": 1,
+      "api": "http://zuidazy.me/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
