@@ -520,6 +520,14 @@
     "priority": 5
   },
   {
+    "id": "zuida1",
+    "name": "🎬最大资源1",
+    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "jinying1",
     "name": "🎬金鹰点播1",
     "baseUrl": "https://jinyingzy.com/api.php/provide/vod",
@@ -587,6 +595,14 @@
     "id": "haohua2",
     "name": "豪华资源站2",
     "baseUrl": "https://haohuazy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "zuidazy2",
+    "name": "最大资源站2",
+    "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
     "group": "normal",
     "enabled": true,
     "priority": 5
