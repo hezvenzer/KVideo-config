@@ -8,6 +8,14 @@
     "priority": 1
   },
   {
+    "id": "haokan",
+    "name": "🎬-好看资源",
+    "baseUrl": "https://hkzyw.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "changzhang",
     "name": "up厂长资源",
     "baseUrl": "https://api.changzhang.tv/api.php/provide/vod",
@@ -59,6 +67,14 @@
     "id": "lezhizy",
     "name": "乐子资源",
     "baseUrl": "https://cj.lziapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "twzy",
+    "name": "TW资源站",
+    "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 1
@@ -360,6 +376,14 @@
     "priority": 1
   },
   {
+    "id": "jingping98",
+    "name": "🔞精品98资源",
+    "baseUrl": "https://jp98.vip/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "mianfei",
     "name": "🔞免费资源",
     "baseUrl": "https://yuanlib.com/api.php/provide/vod",
@@ -475,6 +499,14 @@
     "id": "jingpin",
     "name": "🔞精品资源",
     "baseUrl": "https://www.jingpinx.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "souav",
+    "name": "🔞souavZY",
+    "baseUrl": "https://api.souavzyw.cc/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
     "priority": 1
@@ -848,25 +880,9 @@
     "priority": 5
   },
   {
-    "id": "jingping98",
-    "name": "🔞精品98资源",
-    "baseUrl": "https://jp98.vip/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "lsbzy",
     "name": "🔞-老色逼-",
     "baseUrl": "https://apilsbzy1.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "hsck1",
-    "name": "🔞黄色仓库1",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
     "group": "premium",
     "enabled": true,
     "priority": 5
@@ -1024,30 +1040,21 @@
     "priority": 10
   },
   {
-    "id": "souav",
-    "name": "🔞souavZY",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 109,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "souav",
-    "name": "🔞搜A-V资源站",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 109,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "twzy",
-    "name": "TW资源站",
-    "baseUrl": "https://cj.10010888.xyz/api.php/provide/vod",
+    "id": "tianya2",
+    "name": "up天涯资源2",
+    "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 127,
+    "priority": 101,
+    "_comment": "接口解析错误"
+  },
+  {
+    "id": "hsck1",
+    "name": "🔞黄色仓库1",
+    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 101,
     "_comment": "超时/宕机"
   },
   {
@@ -1058,15 +1065,6 @@
     "enabled": false,
     "priority": 130,
     "_comment": "超时/宕机"
-  },
-  {
-    "id": "tianya2",
-    "name": "up天涯资源2",
-    "baseUrl": "https://tyyszy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 130,
-    "_comment": "接口解析错误"
   },
   {
     "id": "bdzy",
