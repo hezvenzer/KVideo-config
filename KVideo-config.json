@@ -6,6 +6,13 @@
   "group": "normal",
   "enabled": true
 },
+ {
+  "id": "haokan",
+  "name": "🎬-好看资源",
+  "baseUrl": "https://hkzyw.com/api.php/provide/vod",
+  "group": "normal",
+  "enabled": true
+},
   {
     "id": "cycani_source",
     "name": "次元城",
@@ -101,7 +108,7 @@
  {
   "id": "twzy",
   "name": "TW资源站",
-  "baseUrl": "https://cj.10010888.xyz/api.php/provide/vod",
+  "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
   "group": "normal",
   "enabled": true
 },
@@ -115,7 +122,7 @@
  {
   "id": "tianya2",
   "name": "up天涯资源2",
-  "baseUrl": "https://tyyszy.com/api.php/provide/vod",
+  "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
   "group": "normal",
   "enabled": true
 },
@@ -646,7 +653,7 @@
   {
     "id": "souav",
     "name": "🔞souavZY",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
+    "baseUrl": "https://api.souavzyw.cc/api.php/provide/vod",
     "group": "premium",
     "enabled": true
   },
@@ -1165,13 +1172,6 @@
     "id": "ckzy",
     "name": "🔞ck资源站",
     "baseUrl": "https://ckzy.me/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true
-  },
-  {
-    "id": "souav",
-    "name": "🔞搜A-V资源站",
-    "baseUrl": "https://api.souavzyw.net/api.php/provide/vod",
     "group": "premium",
     "enabled": true
   },
