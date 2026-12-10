@@ -646,5 +646,13 @@
     "group": "normal",
     "enabled": true,
     "priority": 5
+  },
+  {
+    "id": "tianya1",
+    "name": "up天涯资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
+    "group": "normal",
+    "enabled": true,
+    "priority": 10
   }
 ]
