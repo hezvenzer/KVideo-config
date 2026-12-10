@@ -356,6 +356,13 @@
     "group": "premium",
     "enabled": true
   },
+ {
+    "id": "weimi",
+    "name": "🔞维密视频1",
+    "baseUrl": "https://api.weimi11.xyz/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true
+  },
   {
     "id": "155zy",
     "name": "🔞155-资源",
