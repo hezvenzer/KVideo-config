@@ -89,7 +89,7 @@
   "name": "up百度资源",
   "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
   "group": "normal",
-  "enabled": true
+  "enabled": false
 },
  {
   "id": "uuzy",
@@ -333,7 +333,7 @@
     "name": "🎬百度云zy",
     "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
     "group": "normal",
-    "enabled": true
+    "enabled": false
   },
  {
     "id": "aidan1",
