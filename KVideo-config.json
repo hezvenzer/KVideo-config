@@ -359,7 +359,7 @@
  {
     "id": "weimi",
     "name": "🔞维密视频1",
-    "baseUrl": "https://api.weimizy.com/api.php/provide/vod",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/weimizy",
     "group": "premium",
     "enabled": true
   },
@@ -549,6 +549,13 @@
     "id": "honglou2",
     "name": "🔞红楼资源2",
     "baseUrl": "https://www.hlzy.my/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false
+  },
+ {
+    "id": "weimi",
+    "name": "🔞维密视频1",
+    "baseUrl": "https://api.weimizy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false
   },
