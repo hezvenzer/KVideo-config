@@ -732,6 +732,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_17600cde",
+      "name": "up天涯资源1",
+      "type": 1,
+      "api": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_7f9b3e73",
       "name": "[18+] 🔞麻豆视频1",
       "type": 1,
@@ -894,6 +903,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a_d0fd8377",
+      "name": "[18+] 🔞奶香资源1",
+      "type": 1,
+      "api": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/naixxzy-com",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_a6a46693",
       "name": "[18+] 🔞森林资源",
       "type": 1,
@@ -1042,15 +1060,6 @@
       "name": "[18+] 🔞-老色逼-",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_979dfd02",
-      "name": "[18+] 🔞黄色仓库1",
-      "type": 1,
-      "api": "https://hsckzy.xyz/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
