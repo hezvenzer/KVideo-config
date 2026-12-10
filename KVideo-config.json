@@ -359,7 +359,7 @@
  {
     "id": "weimi",
     "name": "🔞维密视频1",
-    "baseUrl": "https://api.weimi11.xyz/api.php/provide/vod",
+    "baseUrl": "https://api.weimizy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": true
   },
