@@ -264,6 +264,14 @@
     "priority": 1
   },
   {
+    "id": "weimi",
+    "name": "🔞维密视频1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/weimizy",
+    "group": "premium",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "155zy",
     "name": "🔞155-资源",
     "baseUrl": "https://155api.com/api.php/provide/vod",
@@ -952,14 +960,6 @@
     "priority": 5
   },
   {
-    "id": "hsck2",
-    "name": "🔞黄色仓库vip2",
-    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "yutu2",
     "name": "🔞玉兔2",
     "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
@@ -1048,9 +1048,9 @@
     "priority": 10
   },
   {
-    "id": "weimi",
-    "name": "🔞维密视频1",
-    "baseUrl": "https://api.weimizy.com/api.php/provide/vod",
+    "id": "hsck2",
+    "name": "🔞黄色仓库vip2",
+    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
     "priority": 101,
@@ -1062,7 +1062,7 @@
     "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 103,
+    "priority": 104,
     "_comment": "接口解析错误"
   },
   {
@@ -1339,6 +1339,15 @@
     "id": "honglou2",
     "name": "🔞红楼资源2",
     "baseUrl": "https://www.hlzy.my/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 999,
+    "_comment": "手动禁用"
+  },
+  {
+    "id": "weimi",
+    "name": "🔞维密视频1",
+    "baseUrl": "https://api.weimizy.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
     "priority": 999,
