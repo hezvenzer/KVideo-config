@@ -12,6 +12,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_81fe4d03",
+      "name": "🎬-好看资源",
+      "type": 1,
+      "api": "https://hkzyw.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_07cd20c6",
       "name": "up厂长资源",
       "type": 1,
@@ -75,6 +84,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_da1f97cb",
+      "name": "TW资源站",
+      "type": 1,
+      "api": "https://cj.tianwe.cn/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_c8d8071c",
       "name": "非凡采集https",
       "type": 1,
@@ -97,6 +115,15 @@
       "name": "速博资源",
       "type": 1,
       "api": "https://subocaiji.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_db5eab26",
+      "name": "🎬-爱奇艺1",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -165,6 +192,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a8fedf19",
+      "name": "🎬魔都资源",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_0cdf4a19",
       "name": "🎬非凡资源",
       "type": 1,
@@ -223,6 +259,15 @@
       "name": "🎬红牛资源1",
       "type": 1,
       "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_66f1d0e5",
+      "name": "🎬魔都动漫",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -444,6 +489,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_db5eab26",
+      "name": "爱奇艺资源站2",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_af53eb89",
       "name": "up索尼资源1",
       "type": 1,
@@ -507,6 +561,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_77791ef6",
+      "name": "魔都资源站",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_1857b571",
       "name": "爱坤资源站",
       "type": 1,
@@ -561,28 +624,10 @@
       "filterable": 1
     },
     {
-      "key": "cms_db5eab26",
-      "name": "🎬-爱奇艺1",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_88195273",
       "name": "🎬极速资源",
       "type": 1,
       "api": "https://jszyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a8fedf19",
-      "name": "🎬魔都资源",
-      "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -610,15 +655,6 @@
       "name": "🎬光速资源1",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_66f1d0e5",
-      "name": "🎬魔都动漫",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -687,15 +723,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_db5eab26",
-      "name": "爱奇艺资源站2",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_e98c655d",
       "name": "虎牙资源站",
       "type": 1,
@@ -705,19 +732,19 @@
       "filterable": 1
     },
     {
-      "key": "cms_77791ef6",
-      "name": "魔都资源站",
+      "key": "cms_a_7f9b3e73",
+      "name": "[18+] 🔞麻豆视频1",
       "type": 1,
-      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "api": "https://91md.me/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "cms_a_7f9b3e73",
-      "name": "[18+] 🔞麻豆视频1",
+      "key": "cms_a_d46794e6",
+      "name": "[18+] 🔞维密视频1",
       "type": 1,
-      "api": "https://91md.me/api.php/provide/vod",
+      "api": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/weimizy",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -790,6 +817,15 @@
       "name": "[18+] 🔞星夜资源",
       "type": 1,
       "api": "https://xyezy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_8452840d",
+      "name": "[18+] 🔞精品98资源",
+      "type": 1,
+      "api": "https://jp98.vip/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -903,6 +939,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a_fcec8042",
+      "name": "[18+] 🔞souavZY",
+      "type": 1,
+      "api": "https://api.souavzyw.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_bd37b0e6",
       "name": "[18+] 🔞新极品资源站",
       "type": 1,
@@ -993,15 +1038,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_8452840d",
-      "name": "[18+] 🔞精品98资源",
-      "type": 1,
-      "api": "https://jp98.vip/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_5b4e8d96",
       "name": "[18+] 🔞-老色逼-",
       "type": 1,
@@ -1024,6 +1060,15 @@
       "name": "[18+] 🔞-黄AVZY",
       "type": 1,
       "api": "https://www.pgxdy.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_f1458cc1",
+      "name": "[18+] 🔞黄色仓库vip2",
+      "type": 1,
+      "api": "https://hsckzy.vip/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
