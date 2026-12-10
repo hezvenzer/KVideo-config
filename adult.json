@@ -888,6 +888,14 @@
     "priority": 5
   },
   {
+    "id": "hsck1",
+    "name": "🔞黄色仓库1",
+    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "pgxdy",
     "name": "🔞-黄AVZY",
     "baseUrl": "https://www.pgxdy.com/api/json.php",
@@ -924,14 +932,6 @@
     "name": "金鹰云资源2",
     "baseUrl": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
     "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "hsck2",
-    "name": "🔞黄色仓库vip2",
-    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
-    "group": "premium",
     "enabled": true,
     "priority": 5
   },
@@ -1040,22 +1040,31 @@
     "priority": 10
   },
   {
+    "id": "weimi",
+    "name": "🔞维密视频1",
+    "baseUrl": "https://api.weimi11.xyz/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 101,
+    "_comment": "超时/宕机"
+  },
+  {
+    "id": "hsck2",
+    "name": "🔞黄色仓库vip2",
+    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 101,
+    "_comment": "超时/宕机"
+  },
+  {
     "id": "tianya2",
     "name": "up天涯资源2",
     "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "接口解析错误"
-  },
-  {
-    "id": "hsck1",
-    "name": "🔞黄色仓库1",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 101,
-    "_comment": "超时/宕机"
   },
   {
     "id": "baidu",
