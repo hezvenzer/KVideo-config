@@ -480,6 +480,14 @@
     "priority": 1
   },
   {
+    "id": "naixiang1",
+    "name": "🔞奶香资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/naixxzy-com",
+    "group": "premium",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "senlin",
     "name": "🔞森林资源",
     "baseUrl": "https://beiyong.slapibf.com/api.php/provide/vod",
@@ -1052,9 +1060,8 @@
     "name": "🔞X色仓库资源3",
     "baseUrl": "https://hsckzy888.com/api.php/provide/vod",
     "group": "premium",
-    "enabled": false,
-    "priority": 101,
-    "_comment": "超时/宕机"
+    "enabled": true,
+    "priority": 10
   },
   {
     "id": "tianya2",
@@ -1062,7 +1069,7 @@
     "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 105,
+    "priority": 106,
     "_comment": "接口解析错误"
   },
   {
@@ -1082,15 +1089,6 @@
     "enabled": false,
     "priority": 130,
     "_comment": "搜索无结果"
-  },
-  {
-    "id": "naixiang1",
-    "name": "🔞奶香资源1",
-    "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 130,
-    "_comment": "接口解析错误"
   },
   {
     "id": "msnii1",
@@ -1154,15 +1152,6 @@
     "enabled": false,
     "priority": 130,
     "_comment": "搜索无结果"
-  },
-  {
-    "id": "naixx2",
-    "name": "🔞奶香香资源站2",
-    "baseUrl": "https://naixxzy.com/api.php/provide/vod/",
-    "group": "premium",
-    "enabled": false,
-    "priority": 130,
-    "_comment": "接口解析错误"
   },
   {
     "id": "semao",
@@ -1420,6 +1409,15 @@
     "id": "aosika9",
     "name": "🔞奥斯卡资源站9",
     "baseUrl": "https://aosikazy9.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 999,
+    "_comment": "手动禁用"
+  },
+  {
+    "id": "naixx2",
+    "name": "🔞奶香香资源站2",
+    "baseUrl": "https://naixxzy.com/api.php/provide/vod/",
     "group": "premium",
     "enabled": false,
     "priority": 999,
