@@ -960,6 +960,14 @@
     "priority": 5
   },
   {
+    "id": "hsck2",
+    "name": "🔞黄色仓库vip2",
+    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "yutu2",
     "name": "🔞玉兔2",
     "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
@@ -1044,14 +1052,6 @@
     "name": "🔞X色仓库资源3",
     "baseUrl": "https://hsckzy888.com/api.php/provide/vod",
     "group": "premium",
-    "enabled": true,
-    "priority": 10
-  },
-  {
-    "id": "hsck2",
-    "name": "🔞黄色仓库vip2",
-    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
-    "group": "premium",
     "enabled": false,
     "priority": 101,
     "_comment": "超时/宕机"
@@ -1062,26 +1062,8 @@
     "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 104,
+    "priority": 105,
     "_comment": "接口解析错误"
-  },
-  {
-    "id": "baidu",
-    "name": "up百度资源",
-    "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 130,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "bdzy",
-    "name": "🎬百度云zy",
-    "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 130,
-    "_comment": "超时/宕机"
   },
   {
     "id": "huosu",
@@ -1264,6 +1246,15 @@
     "_comment": "手动禁用"
   },
   {
+    "id": "baidu",
+    "name": "up百度资源",
+    "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 999,
+    "_comment": "手动禁用"
+  },
+  {
     "id": "uuzy",
     "name": "upUU资源",
     "baseUrl": "https://uuzy.me/api.php/provide/vod",
@@ -1294,6 +1285,15 @@
     "id": "dbzy-tv",
     "name": "🎬up豆瓣资源",
     "baseUrl": "https://caiji.dbzy5.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 999,
+    "_comment": "手动禁用"
+  },
+  {
+    "id": "bdzy",
+    "name": "🎬百度云zy",
+    "baseUrl": "https://api.apibdzy.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
     "priority": 999,
