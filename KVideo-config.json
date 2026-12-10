@@ -611,7 +611,7 @@
   {
     "id": "naixiang1",
     "name": "🔞奶香资源1",
-    "baseUrl": "https://Naixxzy.com/api.php/provide/vod",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/naixxzy-com",
     "group": "premium",
     "enabled": true
   },
@@ -1033,7 +1033,7 @@
     "name": "🔞奶香香资源站2",
     "baseUrl": "https://naixxzy.com/api.php/provide/vod/",
     "group": "premium",
-    "enabled": true
+    "enabled": false
   },
  {
     "id": "gdlsp",
