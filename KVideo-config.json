@@ -117,7 +117,7 @@
    "name": "up天涯资源1",
    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
    "group": "normal",
-   "enabled": false
+   "enabled": true
 },
  {
   "id": "tianya2",
