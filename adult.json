@@ -1064,15 +1064,6 @@
     "priority": 10
   },
   {
-    "id": "tianya2",
-    "name": "up天涯资源2",
-    "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 106,
-    "_comment": "接口解析错误"
-  },
-  {
     "id": "huosu",
     "name": "🔞火速资源",
     "baseUrl": "https://api.huosuapi.cc/api.php/provide/vod",
@@ -1255,7 +1246,16 @@
   {
     "id": "tianya1",
     "name": "up天涯资源1",
-    "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod/?ac=list",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
+    "group": "normal",
+    "enabled": false,
+    "priority": 999,
+    "_comment": "手动禁用"
+  },
+  {
+    "id": "tianya2",
+    "name": "up天涯资源2",
+    "baseUrl": "https://ty.tyyszy5.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
     "priority": 999,
