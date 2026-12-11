@@ -920,6 +920,14 @@
     "priority": 5
   },
   {
+    "id": "hsck1",
+    "name": "🔞黄色仓库1",
+    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "pgxdy",
     "name": "🔞-黄AVZY",
     "baseUrl": "https://www.pgxdy.com/api/json.php",
@@ -1056,21 +1064,12 @@
     "priority": 10
   },
   {
-    "id": "hsck1",
-    "name": "🔞黄色仓库1",
-    "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 101,
-    "_comment": "超时/宕机"
-  },
-  {
     "id": "hsck3",
     "name": "🔞X色仓库资源3",
     "baseUrl": "https://hsckzy888.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
