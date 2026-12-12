@@ -72,14 +72,6 @@
     "priority": 1
   },
   {
-    "id": "twzy",
-    "name": "TW资源站",
-    "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "feifancj",
     "name": "非凡采集https",
     "baseUrl": "https://cj.ffzyapi.com/api.php/provide/vod",
@@ -1068,8 +1060,16 @@
     "name": "🔞X色仓库资源3",
     "baseUrl": "https://hsckzy888.com/api.php/provide/vod",
     "group": "premium",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "id": "twzy",
+    "name": "TW资源站",
+    "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
+    "group": "normal",
     "enabled": false,
-    "priority": 102,
+    "priority": 101,
     "_comment": "超时/宕机"
   },
   {
