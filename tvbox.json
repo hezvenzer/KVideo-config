@@ -93,15 +93,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_da1f97cb",
-      "name": "TW资源站",
-      "type": 1,
-      "api": "https://cj.tianwe.cn/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_c8d8071c",
       "name": "非凡采集https",
       "type": 1,
