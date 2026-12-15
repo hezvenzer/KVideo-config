@@ -928,6 +928,14 @@
     "priority": 5
   },
   {
+    "id": "zuida1",
+    "name": "🎬最大资源1",
+    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "yutu",
     "name": "🔞玉兔资源",
     "baseUrl": "https://apiyutu.com/api.php/provide/vod",
@@ -987,6 +995,14 @@
     "id": "haohua2",
     "name": "豪华资源站2",
     "baseUrl": "https://haohuazy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "zuidazy2",
+    "name": "最大资源站2",
+    "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
     "group": "normal",
     "enabled": true,
     "priority": 5
@@ -1053,25 +1069,7 @@
     "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 101,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "zuida1",
-    "name": "🎬最大资源1",
-    "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 101,
-    "_comment": "超时/宕机"
-  },
-  {
-    "id": "zuidazy2",
-    "name": "最大资源站2",
-    "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
-    "group": "normal",
-    "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
