@@ -1065,6 +1065,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a_7c2ac483",
+      "name": "[18+] 🔞-黄AVZY",
+      "type": 1,
+      "api": "https://www.pgxdy.com/api/json.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_f1458cc1",
       "name": "[18+] 🔞黄色仓库vip2",
       "type": 1,
@@ -1078,6 +1087,15 @@
       "name": "[18+] 🔞玉兔2",
       "type": 1,
       "api": "https://yutuzy10.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_5b27aee0",
+      "name": "[18+] 🔞香奶儿资源站",
+      "type": 1,
+      "api": "https://www.gdlsp.com/api/json.php",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
