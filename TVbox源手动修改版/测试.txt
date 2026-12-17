@@ -1,0 +1,28 @@
+百度资源
+
+https://api.apibdzy.com/api.php/provide/vod
+
+艾旦影视1
+
+https://lovedan.net/api.php/provide/vod
+
+乐园
+
+https://xxavs.com/api.php/provide/vod/  #关了
+
+步步高资源
+
+https://api.yparse.com/api/json
+
+
+uu资源
+
+https://uuzy.me/api.php/provide/vod
+
+
+独思影视
+http://y.ds05.cn/zyapi.php
+
+艾旦资源2
+
+https://www.ddmf.net/api.php/provide/vod   #连不上
