@@ -16,6 +16,14 @@
     "priority": 1
   },
   {
+    "id": "jiji",
+    "name": "🎬-吉吉资源",
+    "baseUrl": "https://caiji.jjzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "changzhang",
     "name": "up厂长资源",
     "baseUrl": "https://api.changzhang.tv/api.php/provide/vod",
@@ -35,6 +43,14 @@
     "id": "xiguazyw",
     "name": "up西瓜资源",
     "baseUrl": "https://caiji.xgzyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
+    "id": "jingyu",
+    "name": "鲸鱼资源",
+    "baseUrl": "https://jyzyapi.com/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 1
@@ -464,6 +480,14 @@
     "priority": 1
   },
   {
+    "id": "haohua2",
+    "name": "豪华资源站2",
+    "baseUrl": "https://haohuazy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "renren",
     "name": "人人资源站",
     "baseUrl": "http://43.139.196.163:31308/gather/json",
@@ -600,9 +624,9 @@
     "priority": 1
   },
   {
-    "id": "jingyu",
-    "name": "鲸鱼资源",
-    "baseUrl": "https://jyzyapi.com/provide/vod",
+    "id": "tianya1",
+    "name": "up天涯资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
     "group": "normal",
     "enabled": true,
     "priority": 5
@@ -624,27 +648,11 @@
     "priority": 5
   },
   {
-    "id": "haohua2",
-    "name": "豪华资源站2",
-    "baseUrl": "https://haohuazy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "zuidazy2",
     "name": "最大资源站2",
     "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
     "group": "normal",
     "enabled": true,
     "priority": 5
-  },
-  {
-    "id": "tianya1",
-    "name": "up天涯资源1",
-    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
-    "group": "normal",
-    "enabled": true,
-    "priority": 10
   }
 ]
