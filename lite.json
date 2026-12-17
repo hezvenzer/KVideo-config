@@ -24,6 +24,14 @@
     "priority": 1
   },
   {
+    "id": "yinghua1",
+    "name": "🎬-up樱花资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/m3u8-apiyhzy-com",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "changzhang",
     "name": "up厂长资源",
     "baseUrl": "https://api.changzhang.tv/api.php/provide/vod",
@@ -360,6 +368,14 @@
     "priority": 1
   },
   {
+    "id": "feifan",
+    "name": "非凡资源",
+    "baseUrl": "http://www.ffzy.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "wujin",
     "name": "无尽资源",
     "baseUrl": "https://api.wujinapi.me/api.php/provide/vod",
@@ -635,14 +651,6 @@
     "id": "zuida1",
     "name": "🎬最大资源1",
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
-    "id": "feifan",
-    "name": "非凡资源",
-    "baseUrl": "http://www.ffzy.tv/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 5

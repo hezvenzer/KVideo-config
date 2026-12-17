@@ -24,6 +24,14 @@
     "priority": 1
   },
   {
+    "id": "yinghua1",
+    "name": "🎬-up樱花资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/m3u8-apiyhzy-com",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "changzhang",
     "name": "up厂长资源",
     "baseUrl": "https://api.changzhang.tv/api.php/provide/vod",
@@ -592,6 +600,14 @@
     "priority": 1
   },
   {
+    "id": "feifan",
+    "name": "非凡资源",
+    "baseUrl": "http://www.ffzy.tv/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "wujin",
     "name": "无尽资源",
     "baseUrl": "https://api.wujinapi.me/api.php/provide/vod",
@@ -992,14 +1008,6 @@
     "priority": 5
   },
   {
-    "id": "feifan",
-    "name": "非凡资源",
-    "baseUrl": "http://www.ffzy.tv/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "hsck2",
     "name": "🔞黄色仓库vip2",
     "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
@@ -1072,21 +1080,12 @@
     "priority": 10
   },
   {
-    "id": "yinghua",
-    "name": "🎬-up樱花资源",
-    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": false,
-    "priority": 101,
-    "_comment": "超时/宕机"
-  },
-  {
     "id": "twzy",
     "name": "TW资源站",
     "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 105,
+    "priority": 106,
     "_comment": "超时/宕机"
   },
   {
@@ -1228,6 +1227,15 @@
     "id": "cycani_source",
     "name": "次元城",
     "baseUrl": "https://myani.ccbccb.workers.dev/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false,
+    "priority": 999,
+    "_comment": "手动禁用"
+  },
+  {
+    "id": "yinghua2",
+    "name": "🎬-up樱花资源2",
+    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
     "priority": 999,
