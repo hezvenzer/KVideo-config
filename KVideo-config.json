@@ -29,11 +29,18 @@
   "enabled": true
 },
  {
-    "id": "yinghua",
-    "name": "🎬-up樱花资源",
-    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+    "id": "yinghua1",
+    "name": "🎬-up樱花资源1",
+    "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/m3u8-apiyhzy-com",
     "group": "normal",
     "enabled": true
+  },
+ {
+    "id": "yinghua2",
+    "name": "🎬-up樱花资源2",
+    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": false
   },
   {
   "id": "changzhang",
