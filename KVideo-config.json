@@ -22,6 +22,20 @@
     "enabled": false
   },
   {
+  "id": "jiji",
+  "name": "🎬-吉吉资源",
+  "baseUrl": "https://caiji.jjzyapi.com/api.php/provide/vod",
+  "group": "normal",
+  "enabled": true
+},
+ {
+    "id": "yinghua",
+    "name": "🎬-up樱花资源",
+    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true
+  },
+  {
   "id": "changzhang",
   "name": "up厂长资源",
   "baseUrl": "https://api.changzhang.tv/api.php/provide/vod",
@@ -740,13 +754,6 @@
     "baseUrl": "https://subocj.com/api.php/provide/vod/at/json",
     "group": "normal",
     "enabled": true
-  },
-  {
-    "id": "yinghuah",
-    "name": "up樱花资源",
-    "baseUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod/?ac=list",
-    "group": "normal",
-    "enabled": false
   },
   {
     "id": "shandian1",
