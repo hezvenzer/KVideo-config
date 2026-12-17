@@ -223,6 +223,13 @@
     "group": "normal",
     "enabled": true
   },
+ {
+    "id": "dytt2",
+    "name": "🎬电影天堂2",
+    "baseUrl": "https://api.dyttcj.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true
+  },
   {
     "id": "maoyan",
     "name": "🎬猫眼资源",
