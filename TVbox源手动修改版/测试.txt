@@ -8,7 +8,7 @@ https://lovedan.net/api.php/provide/vod
 
 乐园
 
-https://xxavs.com/api.php/provide/vod/  #关了
+https://xxavs.com/api.php/provide/vod/  #失效
 
 步步高资源
 
@@ -21,8 +21,16 @@ https://uuzy.me/api.php/provide/vod
 
 
 独思影视
-http://y.ds05.cn/zyapi.php
+http://y.ds05.cn/zyapi.php  #失效
 
 艾旦资源2
 
-https://www.ddmf.net/api.php/provide/vod   #连不上
+https://www.ddmf.net/api.php/provide/vod
+
+🎬up豆瓣资源
+
+https://caiji.dbzy5.com/api.php/provide/vod  #失效
+
+🎬樱花资源
+
+https://m3u8.apiyhzy.com/api.php/provide/vod    #国内连不上
