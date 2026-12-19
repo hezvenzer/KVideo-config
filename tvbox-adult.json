@@ -192,15 +192,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_f9ebea4c",
-      "name": "🎬猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_f8738703",
       "name": "🎬量子资源1",
       "type": 1,
@@ -444,15 +435,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_f9ebea4c",
-      "name": "猫眼资源",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_63feeb8d",
       "name": "暴风资源1",
       "type": 1,
@@ -475,15 +457,6 @@
       "name": "金鹰云资源2",
       "type": 1,
       "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_f9ebea4c",
-      "name": "猫眼资源2",
-      "type": 1,
-      "api": "https://api.maoyanapi.top/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -700,6 +673,15 @@
       "name": "🎬光速资源1",
       "type": 1,
       "api": "https://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_e81f957d",
+      "name": "非凡资源",
+      "type": 1,
+      "api": "http://www.ffzy.tv/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
