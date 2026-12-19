@@ -440,14 +440,6 @@
     "priority": 1
   },
   {
-    "id": "mianfei",
-    "name": "🔞免费资源",
-    "baseUrl": "https://yuanlib.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "heihei",
     "name": "🔞嘿嘿资源",
     "baseUrl": "https://api.heiapi.cc/api.php/provide/vod",
@@ -1064,12 +1056,21 @@
     "priority": 10
   },
   {
+    "id": "mianfei",
+    "name": "🔞免费资源",
+    "baseUrl": "https://yuanlib.com/api.php/provide/vod",
+    "group": "premium",
+    "enabled": false,
+    "priority": 101,
+    "_comment": "超时/宕机"
+  },
+  {
     "id": "maoyan",
     "name": "🎬猫眼资源",
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
@@ -1078,7 +1079,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
@@ -1087,7 +1088,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 101,
+    "priority": 102,
     "_comment": "超时/宕机"
   },
   {
@@ -1096,7 +1097,7 @@
     "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 109,
+    "priority": 110,
     "_comment": "超时/宕机"
   },
   {
