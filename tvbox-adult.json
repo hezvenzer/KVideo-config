@@ -786,15 +786,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_d4ff6ef3",
-      "name": "[18+] 🔞黑料资源",
-      "type": 1,
-      "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_1b44f578",
       "name": "[18+] 🔞大地资源",
       "type": 1,
@@ -912,15 +903,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_a56a2474",
-      "name": "[18+] 🔞黑料资源",
-      "type": 1,
-      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_8d823ae5",
       "name": "[18+] 🔞桃花资源",
       "type": 1,
@@ -1015,15 +997,6 @@
       "name": "[18+] 🔞鲨鱼资源站",
       "type": 1,
       "api": "https://shayuapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_596e2d94",
-      "name": "[18+] 🔞黑料资源站",
-      "type": 1,
-      "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
