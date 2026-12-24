@@ -1011,6 +1011,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a_d4ff6ef3",
+      "name": "[18+] 🔞黑料资源",
+      "type": 1,
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_5b4e8d96",
       "name": "[18+] 🔞-老色逼-",
       "type": 1,
@@ -1024,6 +1033,15 @@
       "name": "[18+] 🔞黄色仓库1",
       "type": 1,
       "api": "https://hsckzy.xyz/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_a56a2474",
+      "name": "[18+] 🔞黑料资源",
+      "type": 1,
+      "api": "https://www.heiliaozyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1078,6 +1096,15 @@
       "name": "[18+] 🔞老色X资源站",
       "type": 1,
       "api": "https://apilsbzy1.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_596e2d94",
+      "name": "[18+] 🔞黑料资源站",
+      "type": 1,
+      "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
