@@ -111,15 +111,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_122ebed9",
-      "name": "乐子资源",
-      "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_c8d8071c",
       "name": "非凡采集https",
       "type": 1,
