@@ -112,14 +112,6 @@
     "priority": 1
   },
   {
-    "id": "iqiyi1",
-    "name": "🎬-爱奇艺1",
-    "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "mahua-1080zyku",
     "name": "麻花资源",
     "baseUrl": "https://api.1080zyku.com/inc/api_mac10.php",
@@ -408,14 +400,6 @@
     "priority": 1
   },
   {
-    "id": "zy360",
-    "name": "360资源站",
-    "baseUrl": "https://360zy.com/api.php/provide/vod/",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "yaya1",
     "name": "鸭鸭资源站1",
     "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/cj-yayazy-net",
@@ -443,14 +427,6 @@
     "id": "muji",
     "name": "母鸡资源站",
     "baseUrl": "https://mujiziyuan00.com/api.php/provide/vod/?ac=list",
-    "group": "normal",
-    "enabled": true,
-    "priority": 1
-  },
-  {
-    "id": "iqiyi2",
-    "name": "爱奇艺资源站2",
-    "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 1
@@ -560,6 +536,14 @@
     "priority": 1
   },
   {
+    "id": "lezhizy",
+    "name": "乐子资源",
+    "baseUrl": "https://cj.lziapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "tianya1",
     "name": "up天涯资源1",
     "baseUrl": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/ty-tyyszy5-com",
@@ -627,6 +611,14 @@
     "id": "zuidazy2",
     "name": "最大资源站2",
     "baseUrl": "http://zuidazy.me/api.php/provide/vod/",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "iqiyi2",
+    "name": "爱奇艺资源站2",
+    "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
     "group": "normal",
     "enabled": true,
     "priority": 5
