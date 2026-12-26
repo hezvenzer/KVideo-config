@@ -138,15 +138,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_db5eab26",
-      "name": "🎬-爱奇艺1",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_992ae5cb",
       "name": "麻花资源",
       "type": 1,
@@ -471,15 +462,6 @@
       "filterable": 1
     },
     {
-      "key": "cms_b06ceb0b",
-      "name": "360资源站",
-      "type": 1,
-      "api": "https://360zy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_0af4d37d",
       "name": "鸭鸭资源站1",
       "type": 1,
@@ -511,15 +493,6 @@
       "name": "母鸡资源站",
       "type": 1,
       "api": "https://mujiziyuan00.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_db5eab26",
-      "name": "爱奇艺资源站2",
-      "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -642,6 +615,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_122ebed9",
+      "name": "乐子资源",
+      "type": 1,
+      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_17600cde",
       "name": "up天涯资源1",
       "type": 1,
@@ -718,6 +700,15 @@
       "name": "最大资源站2",
       "type": 1,
       "api": "http://zuidazy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_db5eab26",
+      "name": "爱奇艺资源站2",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
