@@ -552,6 +552,14 @@
     "priority": 5
   },
   {
+    "id": "iqiyi1",
+    "name": "🎬-爱奇艺1",
+    "baseUrl": "https://iqiyizyapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "zuida1",
     "name": "🎬最大资源1",
     "baseUrl": "https://api.zuidapi.com/api.php/provide/vod",
@@ -595,6 +603,14 @@
     "id": "huya",
     "name": "虎牙资源",
     "baseUrl": "https://www.huyaapi.com/api.php/provide/vod",
+    "group": "normal",
+    "enabled": true,
+    "priority": 5
+  },
+  {
+    "id": "zy360",
+    "name": "360资源站",
+    "baseUrl": "https://360zy.com/api.php/provide/vod/",
     "group": "normal",
     "enabled": true,
     "priority": 5
