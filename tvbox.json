@@ -633,6 +633,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_db5eab26",
+      "name": "🎬-爱奇艺1",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_8468aa5e",
       "name": "🎬最大资源1",
       "type": 1,
@@ -682,6 +691,15 @@
       "name": "虎牙资源",
       "type": 1,
       "api": "https://www.huyaapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_b06ceb0b",
+      "name": "360资源站",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

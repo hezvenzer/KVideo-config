@@ -624,6 +624,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_db5eab26",
+      "name": "🎬-爱奇艺1",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_8468aa5e",
       "name": "🎬最大资源1",
       "type": 1,
@@ -678,6 +687,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_b06ceb0b",
+      "name": "360资源站",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_462ef6ab",
       "name": "光速资源站3",
       "type": 1,
@@ -727,6 +745,15 @@
       "name": "[18+] 🔞维密视频1",
       "type": 1,
       "api": "https://tvbox-harvest-cms.ccbccb.workers.dev/vod/weimizy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_ccf2a73c",
+      "name": "[18+] 🔞玉兔资源",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -840,10 +867,10 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_b881aeb4",
-      "name": "[18+] 🔞小鸡资源",
+      "key": "cms_a_5b4e8d96",
+      "name": "[18+] 🔞-老色逼-",
       "type": 1,
-      "api": "https://api.xiaojizy.live/provide/vod",
+      "api": "https://apilsbzy1.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -912,6 +939,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a_76f59869",
+      "name": "[18+] 🔞玉兔2",
+      "type": 1,
+      "api": "https://yutuzy10.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_bd37b0e6",
       "name": "[18+] 🔞新极品资源站",
       "type": 1,
@@ -934,6 +970,15 @@
       "name": "[18+] 🔞滴滴资源站",
       "type": 1,
       "api": "https://api.ddapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_a_7de11eca",
+      "name": "[18+] 🔞玉兔资源站",
+      "type": 1,
+      "api": "https://apiyutu.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -966,6 +1011,15 @@
       "filterable": 1
     },
     {
+      "key": "cms_a_b0144a61",
+      "name": "[18+] 🔞老色X资源站",
+      "type": 1,
+      "api": "https://apilsbzy1.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_a_f44fe179",
       "name": "[18+] 🔞辣椒资源站2",
       "type": 1,
@@ -984,28 +1038,10 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_ccf2a73c",
-      "name": "[18+] 🔞玉兔资源",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_d4ff6ef3",
       "name": "[18+] 🔞黑料资源",
       "type": 1,
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_5b4e8d96",
-      "name": "[18+] 🔞-老色逼-",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1047,37 +1083,10 @@
       "filterable": 1
     },
     {
-      "key": "cms_a_76f59869",
-      "name": "[18+] 🔞玉兔2",
-      "type": 1,
-      "api": "https://yutuzy10.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "cms_a_5b27aee0",
       "name": "[18+] 🔞香奶儿资源站",
       "type": 1,
       "api": "https://www.gdlsp.com/api/json.php",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_7de11eca",
-      "name": "[18+] 🔞玉兔资源站",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "cms_a_b0144a61",
-      "name": "[18+] 🔞老色X资源站",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
