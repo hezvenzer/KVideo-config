@@ -640,14 +640,6 @@
     "priority": 1
   },
   {
-    "id": "jipin",
-    "name": "🔞新极品资源站",
-    "baseUrl": "https://jipinvip1.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 1
-  },
-  {
     "id": "renren",
     "name": "人人资源站",
     "baseUrl": "http://43.139.196.163:31308/gather/json",
@@ -912,6 +904,14 @@
     "priority": 5
   },
   {
+    "id": "xiaoji",
+    "name": "🔞小鸡资源",
+    "baseUrl": "https://api.xiaojizy.live/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 5
+  },
+  {
     "id": "hsck1",
     "name": "🔞黄色仓库1",
     "baseUrl": "https://hsckzy.xyz/api.php/provide/vod",
@@ -1048,13 +1048,13 @@
     "priority": 5
   },
   {
-    "id": "xiaoji",
-    "name": "🔞小鸡资源",
-    "baseUrl": "https://api.xiaojizy.live/provide/vod",
+    "id": "jipin",
+    "name": "🔞新极品资源站",
+    "baseUrl": "https://jipinvip1.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 102,
-    "_comment": "搜索无结果"
+    "priority": 101,
+    "_comment": "超时/宕机"
   },
   {
     "id": "mianfei",
@@ -1062,7 +1062,7 @@
     "baseUrl": "https://yuanlib.com/api.php/provide/vod",
     "group": "premium",
     "enabled": false,
-    "priority": 109,
+    "priority": 110,
     "_comment": "超时/宕机"
   },
   {
@@ -1071,7 +1071,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 110,
+    "priority": 111,
     "_comment": "超时/宕机"
   },
   {
@@ -1080,7 +1080,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 110,
+    "priority": 111,
     "_comment": "超时/宕机"
   },
   {
@@ -1089,7 +1089,7 @@
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 110,
+    "priority": 111,
     "_comment": "超时/宕机"
   },
   {
@@ -1098,7 +1098,7 @@
     "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 118,
+    "priority": 119,
     "_comment": "超时/宕机"
   },
   {
