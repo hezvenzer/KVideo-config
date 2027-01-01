@@ -608,6 +608,14 @@
     "priority": 1
   },
   {
+    "id": "hsck2",
+    "name": "🔞黄色仓库vip2",
+    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
+    "group": "premium",
+    "enabled": true,
+    "priority": 1
+  },
+  {
     "id": "yutu2",
     "name": "🔞玉兔2",
     "baseUrl": "https://yutuzy10.com/api.php/provide/vod",
@@ -960,14 +968,6 @@
     "priority": 5
   },
   {
-    "id": "hsck2",
-    "name": "🔞黄色仓库vip2",
-    "baseUrl": "https://hsckzy.vip/api.php/provide/vod",
-    "group": "premium",
-    "enabled": true,
-    "priority": 5
-  },
-  {
     "id": "zy360",
     "name": "360资源站",
     "baseUrl": "https://360zy.com/api.php/provide/vod/",
@@ -1056,37 +1056,34 @@
     "priority": 5
   },
   {
-    "id": "mianfei",
-    "name": "🔞免费资源",
-    "baseUrl": "https://yuanlib.com/api.php/provide/vod",
-    "group": "premium",
-    "enabled": false,
-    "priority": 113,
-    "_comment": "超时/宕机"
-  },
-  {
     "id": "maoyan",
     "name": "🎬猫眼资源",
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
-    "enabled": false,
-    "priority": 114,
-    "_comment": "超时/宕机"
+    "enabled": true,
+    "priority": 10
   },
   {
     "id": "maoyan",
     "name": "猫眼资源",
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
-    "enabled": false,
-    "priority": 114,
-    "_comment": "超时/宕机"
+    "enabled": true,
+    "priority": 10
   },
   {
     "id": "maoyan2",
     "name": "猫眼资源2",
     "baseUrl": "https://api.maoyanapi.top/api.php/provide/vod",
     "group": "normal",
+    "enabled": true,
+    "priority": 10
+  },
+  {
+    "id": "mianfei",
+    "name": "🔞免费资源",
+    "baseUrl": "https://yuanlib.com/api.php/provide/vod",
+    "group": "premium",
     "enabled": false,
     "priority": 114,
     "_comment": "超时/宕机"
@@ -1097,7 +1094,7 @@
     "baseUrl": "https://cj.tianwe.cn/api.php/provide/vod",
     "group": "normal",
     "enabled": false,
-    "priority": 122,
+    "priority": 123,
     "_comment": "超时/宕机"
   },
   {
@@ -1197,7 +1194,7 @@
     "group": "premium",
     "enabled": false,
     "priority": 130,
-    "_comment": "搜索无结果"
+    "_comment": "超时/宕机"
   },
   {
     "id": "ckzy",
